@@ -1,0 +1,7 @@
+#workskin .twt {font-family:Helvetica,Arial,sans-serif;margin:1em auto;padding:.9em;max-width:32em;border:1px solid #b8c8d0;border-radius:.95em;line-height:1.42}
+#workskin .twt-name {font-weight:bold}
+#workskin .twt-handle,#workskin .twt-timestamp,#workskin .twt-social {font-size:.84em;color:#687987}
+#workskin .twt-icon,#workskin .twt-iconquote {width:2.5em;height:2.5em;border-radius:50%;vertical-align:middle}
+#workskin .twt-content {font-size:1.1em;margin:.7em 0}
+#workskin .twt-quotebox {border:1px solid #bacbd1;border-radius:.75em;padding:.65em}
+#workskin .twt-socialimg {max-width:1.25em}

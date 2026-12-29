@@ -1,0 +1,6 @@
+#workskin .texting-container {max-width:32em;margin:1em auto;font-family:sans-serif;}
+#workskin .texting-container>div {margin:.45em 0;}
+#workskin .texting-container .right {text-align:right}
+#workskin .texting-container p {display:table;max-width:78%;font-size:.95em;background:#eceef2;color:#1e2431;padding:.42em .8em;text-align:left;border-radius:1em;margin:.12em 0;break-inside:avoid;}
+#workskin .texting-container .right p {margin-left:auto;background:#175fac;color:#fff;}
+#workskin .texting-container div p.name {background:transparent;color:inherit;font-size:.8em;}

@@ -1,0 +1,5 @@
+#workskin .article-box {margin:1.2em auto;padding:.7em;max-width:38em;border-top:.25em solid currentColor;border-bottom:1px solid currentColor;}
+#workskin .article-box h1 {text-align:left;font-size:1.65em;line-height:1.25;}
+#workskin .article-menu {font:.85em/1.5 sans-serif;border-bottom:1px solid;padding-bottom:.7em;margin-bottom:1em;}
+#workskin .article-menu img {max-width:2em;vertical-align:middle}
+#workskin .article-box .article p {margin:.65em 0;}

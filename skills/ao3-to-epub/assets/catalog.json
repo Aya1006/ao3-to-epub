@@ -1,0 +1,17 @@
+{
+ "discord_v2":[["discord","message"],["discord","channelname"],["discord","system"]],
+ "discord":[],
+ "orv_system":[["windorv","inner"],["windorv","outer"],["windorv","scenario"]],
+ "sranks_system":[["window","windowcontent"],["window","wintitle"],["itemwin","itemcount"]],
+ "sranks_hs":[["hyj","shj"],["hyj","hyh"],["hyj","yj"]],
+ "homestuck_ex":[["prompt","command1"],["prompt","com1"],["aablood","aasign"],["grimbark","block"]],
+ "deworkskin":[["de-convo","de-speaker"],["de-convo","de-skill"]],
+ "wo3":[["twitter-post-component","tp-username"],["message-component","msg-bubble"],["google-search-component","google-search-result"],["button-component","button-component-wrapper"]],
+ "email":[["ebody","textfield"],["windowe","topbare"]],
+ "reddit":[["rd-wrap","rd-card"],["rd-crow","rd-cbody"]],
+ "whatsapp":[["wa-chat","wa-row"],["wa-row","wa-bubble"]],
+ "texting":[["texting-container","left"],["texting-container","right"]],
+ "news":[["article-box","article-menu"],["article-box","article"]],
+ "twitter":[["twt","twt-content"],["twt-header","twt-handle"]],
+ "basic":[["book","dropcap"],["font-sansserif","font-monospace"],["indent","flashback"],["indent","book"]]
+}

@@ -1,0 +1,20 @@
+#workskin .rd-wrap {font-family:Arial,sans-serif;background:#fff;color:#1c1c1c;font-size:.95em;padding:.7em;line-height:1.5;margin:1em auto;max-width:39em}
+#workskin .rd-phdr,#workskin .rd-crow {display:flex;align-items:center;list-style:none}
+#workskin .rd-cavpic,#workskin .rd-sicpic {display:block;border-radius:50%;height:2em;width:2em;margin-right:.55em}
+#workskin .rd-chd,#workskin .rd-subline,#workskin .rd-pauth,#workskin .rd-pacts,#workskin .rd-cacts,#workskin .rd-sort {font-size:.81em;color:#6b7075}
+#workskin .rd-sub,#workskin .rd-ca {color:#212121;font-weight:bold}
+#workskin .rd-title {font-size:1.35em;line-height:1.28;font-weight:bold;margin:.55em 0}
+#workskin .rd-pacts,#workskin .rd-cacts,#workskin .rd-sort {margin:.55em 0 1.15em;}
+#workskin .rd-pacts p>span {background:#eee;border-radius:1em}
+#workskin .rd-vico {height:1em;width:1em;vertical-align:middle;opacity:.5}
+#workskin .rd-dn {transform:rotate(180deg)}
+#workskin .rd-child {margin-left:1.15em;border-left:1px solid #dee1e3;padding-left:.44em}
+#workskin .rd-cbwrap {padding-left:2.55em}
+#workskin details>summary .rd-chd:before {content:"[+] "}
+#workskin details[open]>summary .rd-chd:before {content:"[−] "}
+#workskin .rd-cmts {display:block;overflow:visible;padding-top:.4em}
+#workskin .rd-c,#workskin .rd-kids {margin:0;overflow:visible}
+#workskin .rd-c.rd-child {margin-left:1.15em}
+#workskin .rd-crow {padding:.1em .22em;}
+#workskin .rd-sort {margin:0;padding:.55em 0;}
+#workskin .rd-cbody {line-height:1.5;margin-top:.45em;}

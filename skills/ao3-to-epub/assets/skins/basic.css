@@ -1,0 +1,12 @@
+#workskin .indent {margin:0 6%}
+#workskin .book {text-indent:2em}
+#workskin .dropcap {font-size:2.1em;line-height:1}
+#workskin .caps {font-variant:small-caps}
+#workskin .flashback {font-style:italic}
+#workskin .font-monospace {font-family:monospace}
+#workskin .font-sansserif {font-family:sans-serif}
+#workskin .align-center {text-align:center}
+#workskin .align-right {text-align:right}
+#workskin .border {padding:.65em;border:1px solid}
+#workskin .spoiler {border-bottom:1px dotted currentColor}
+#workskin hr.third {width:33%}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AO3 转 EPUB"
+  short_description: "把 AO3 下载的 HTML 转成电子书，检测并适配作品皮肤"
+  default_prompt: "使用 $ao3-to-epub 把这份 AO3 HTML 转成 EPUB，保留原文排版和作品皮肤。"

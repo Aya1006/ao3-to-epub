@@ -1,0 +1,18 @@
+#workskin .wa-header,#workskin .wa-chat {font-family:Helvetica,Arial,sans-serif;background:#ece5dd;color:#161615;padding:.7em;line-height:1.4;}
+#workskin .wa-header {background:#095f56;color:white;position:relative}
+#workskin .wa-header-back,#workskin .wa-header-avatar,#workskin .wa-header-icons {position:absolute;top:.66em;left:.55em}
+#workskin .wa-header-avatar {left:1.75em;width:1.85em;height:1.85em;border-radius:50%}
+#workskin .wa-header-icons {left:auto;right:.8em}
+#workskin .wa-header-status {color:#c6e8dc;font-size:.72em}
+#workskin .wa-date {display:table;margin:1em auto;background:#dedad5;color:#454545;font-size:.82em;border-radius:1em;padding:.24em .7em;text-align:center}
+#workskin .wa-row {margin-bottom:.52em;text-align:left}
+#workskin .wa-row-out {text-align:right}
+#workskin .wa-msg-av-wrap {display:inline-block;width:2.5em;vertical-align:bottom}
+#workskin .wa-msg-av {width:2.15em;height:2.15em;border-radius:50%;display:block}
+#workskin .wa-row-out .wa-msg-av {margin-left:auto}
+#workskin .wa-bubble {display:inline-block;background:white;text-align:left;max-width:78%;padding:.42em .7em;border-radius:.72em;vertical-align:bottom;box-sizing:border-box}
+#workskin .wa-bubble-out {background:#d9fdd3}
+#workskin .wa-tail.wa-bubble-out {border-bottom-right-radius:.08em}
+#workskin .wa-tail.wa-bubble-in {border-bottom-left-radius:.08em}
+#workskin .wa-sender {display:block;font-size:.85em;font-weight:bold;color:#287d3c}
+#workskin .wa-sndr-p2 {color:#1f7aec}

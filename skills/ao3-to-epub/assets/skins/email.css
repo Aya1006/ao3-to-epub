@@ -1,0 +1,8 @@
+#workskin .topbare,#workskin .textfield,#workskin .ebody {font-family:Arial,sans-serif;margin:0 auto;width:95%;box-sizing:border-box;padding:.25em .45em;background:white;color:#111;border:1px solid #ccc;text-indent:0}
+#workskin .textfield {border-bottom:0;}
+#workskin .topbare {background:#404040;color:white}
+#workskin .topbare:before {content:"Email";font-weight:bold;float:left}
+#workskin .topbare:after {content:"_  ×";float:right}
+#workskin .email-link {color:#1069b0;text-decoration:underline}
+#workskin .attach:before {content:"📎 ";}
+#workskin .ebody p {margin:.9em 0;text-indent:0}

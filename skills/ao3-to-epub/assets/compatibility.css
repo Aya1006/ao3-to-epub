@@ -1,0 +1,64 @@
+#workskin .windowe, #workskin .fields, #workskin .textfield, #workskin .wa-row, #workskin .wa-header, #workskin .wa-date, #workskin .rd-phdr, #workskin .rd-crow, #workskin .rd-cbwrap, #workskin .rd-pacts, #workskin .rd-cacts { page-break-inside:avoid; break-inside:avoid; }
+#workskin .windowe, #workskin .fields, #workskin .topbare, #workskin .wa-header, #workskin .wa-date, #workskin .rd-crow, #workskin .rd-sort, #workskin .rd-title, #workskin .rd-phdr { page-break-after:avoid; break-after:avoid; }
+#workskin .textfield {text-align:left; overflow-wrap:anywhere; word-wrap:break-word;}
+#workskin .email-link { word-break:break-all; }
+#workskin .topbare {line-height:1.15; text-align:left;}
+#workskin .topbare:before {width:auto;}
+#workskin .attach {display:inline; overflow-wrap:anywhere;}
+#workskin .ebody p {margin:1.15em 0; line-height:1.55; widows:2; orphans:2;}
+#workskin .ebody p.blank {margin:0;line-height:1.1;}
+#workskin .ebody { -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+#workskin .rd-wrap {overflow:visible; text-align:left;}
+#workskin .rd-c, #workskin .rd-ccnt,#workskin .rd-chd {display:block;}
+#workskin .rd-crow::-webkit-details-marker {display:none}
+#workskin .rd-crow::marker {content:"";}
+#workskin .rd-crow {list-style:none;}
+#workskin .rd-pacts p,#workskin .rd-cacts p {line-height:1.7;min-width:0;}
+#workskin .rd-pacts span,#workskin .rd-cacts span {white-space:nowrap;}
+#workskin .rd-pacts p>span,#workskin .rd-cacts p>span {display:inline-block;}
+#workskin .rd-vico {max-width:1em;max-height:1em;}
+#workskin .rd-wrap+.rd-wrap {margin-top:2.2em;}
+#workskin .wa-header {margin-top:1.2em; height:auto; min-height:3em; padding:.45em 2em .42em 4.2em;overflow:visible;}
+#workskin .wa-header .wa-header-name, #workskin .wa-header .wa-header-status {position:static;white-space:normal;overflow:visible;}
+#workskin .wa-header .wa-header-status {margin-top:.1em;}
+#workskin .wa-bubble {max-width:80%; max-width:min(80%, calc(100% - 3.4em));}
+#workskin .wa-bubble p {text-align:left;}
+#workskin .wa-chat .wa-date {max-width:100%;box-sizing:border-box;}
+@media (max-width: 42em) {
+ #workskin .rd-wrap {padding:.25em 0;}
+ #workskin .rd-child { margin-left:1.35em; }
+ #workskin .rd-child:last-child::before, #workskin .rd-child:not(:last-child)::before, #workskin .rd-child::after {left:.32em;}
+ #workskin .rd-child::after {width:1.35em;}
+}
+@media (max-width: 30em) {
+ #workskin .rd-wrap {font-size:.96em;}
+ #workskin .rd-child {margin-left:.85em;}
+ #workskin .rd-child:last-child::before, #workskin .rd-child:not(:last-child)::before, #workskin .rd-child::after {left:.82em;}
+ #workskin .rd-child::after {width:.85em;}
+ #workskin .rd-cbwrap {padding-right:.25em; padding-left:3.15em;}
+ #workskin .rd-cacts p>span, #workskin .rd-pacts p>span { margin-right:.42em; }
+ #workskin .wa-bubble {max-width:76%;}
+}
+@media (max-width: 21em) {
+ #workskin .rd-child {margin-left:.55em;}
+ #workskin .rd-child:last-child::before, #workskin .rd-child:not(:last-child)::before, #workskin .rd-child::after {left:1.12em;}
+ #workskin .rd-child::after {width:.55em;}
+ #workskin .wa-bubble {max-width:70%;}
+}
+#workskin .address {display:inline-block;max-width:100%;vertical-align:top;word-break:normal;}
+@media (max-width: 30em) {
+ #workskin .rd-pacts p>span {padding:.28em .47em;margin-right:.35em;}
+ #workskin .rd-pacts p>span:last-child {margin-right:0;}
+}
+/* Keep nested replies readable in readers whose viewport includes offscreen pages. */
+#workskin .rd-child .rd-child .rd-child {margin-left:.7em;}
+#workskin .rd-child .rd-child .rd-child:last-child::before,
+#workskin .rd-child .rd-child .rd-child:not(:last-child)::before,
+#workskin .rd-child .rd-child .rd-child::after {left:.97em;}
+#workskin .rd-child .rd-child .rd-child::after {width:.7em;}
+#workskin .rd-cacts p>span {margin-right:.5em;}
+#workskin .rd-pacts p>span {padding:.28em .45em;margin-right:.32em;}
+#workskin .rd-pacts p>span:last-child {margin-right:0;}
+#workskin .rd-pacts p {width:100%;}
+#workskin .rd-pacts .rd-pvote {white-space:nowrap;}
+#workskin .rd-pacts .rd-pscore {margin:0 .15em;}
